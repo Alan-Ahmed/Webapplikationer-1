@@ -1,0 +1,9 @@
+<ItemGroup>
+	<Compile Include="Dtos\User\*.cs" />
+	<Compile Include="Dtos\Post\*.cs" />
+	<Compile Include="Dtos\Comment\*.cs" />
+	<Compile Include="Services\Interfaces\*.cs" />
+	<Compile Include="Services\*.cs" />
+	<Compile Include="Validators\*.cs" />
+	<Compile Include="Profiles\*.cs" />
+</ItemGroup>
